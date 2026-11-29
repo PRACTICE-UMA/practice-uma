@@ -170,6 +170,15 @@ footer a:hover{color:var(--orange-on-dark)}
 :root[data-theme="dark"] .linea-card:nth-child(1)::before{background:var(--blue-text)}
 :root[data-theme="dark"] .servicios-list li:nth-child(1),:root[data-theme="dark"] .servicios-list li:nth-child(6){border-left-color:var(--blue-text)}
 :root[data-theme="dark"] .miembro-card img{opacity:0.95}
+
+/* TALLER / INSCRIPCIÓN */
+.curso-datos dd a{color:var(--blue-text);font-weight:600}
+.curso-datos .noticia-link-ext{margin-top:1.2rem}
+
+/* PROYECTOS */
+.noticia-aviso{background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--orange-text);border-radius:8px;padding:1rem 1.25rem;margin:0 0 1.5rem;font-size:0.92rem;line-height:1.6;color:var(--text)}
+.noticia-aviso strong{color:var(--orange-text)}
+.noticia-body h3{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--heading);margin:1.6rem 0 0.6rem}
 </style>
 </head>
 <body>
@@ -219,6 +228,69 @@ footer a:hover{color:var(--orange-on-dark)}
   <!-- ============================================================
        PEGA LAS NOTICIAS MÁS RECIENTES AQUÍ ARRIBA
        ============================================================ -->
+
+  <article class="noticia">
+    <div class="noticia-meta">
+      <span class="noticia-cat cat-investigacion">Proyectos de investigación</span>
+      <span class="noticia-fecha">29 de noviembre de 2026</span>
+    </div>
+    <h2>PRACTICE presenta cuatro nuevas propuestas de investigación sobre inclusión, igualdad, sostenibilidad e inteligencia artificial</h2>
+
+    <div class="noticia-aviso"><strong>Importante:</strong> las cuatro propuestas se encuentran en fase de solicitud y evaluación. Su presentación no implica que hayan sido concedidas ni que dispongan actualmente de financiación.</div>
+
+    <div class="noticia-body">
+      <p>El grupo de investigación <strong>PRACTICE (SEJ-732)</strong> de la Universidad de Málaga amplía su actividad investigadora en torno a la inclusión socioeducativa, la igualdad de oportunidades y la transformación social con cuatro nuevas propuestas de proyecto lideradas por miembros del equipo. Dos de ellas dan continuidad al trabajo del grupo sobre las Escuelas de Segunda Oportunidad (E2O), y otras dos abordan la inteligencia artificial generativa y la comunicación institucional inclusiva.</p>
+
+      <h3>Continuidad en las Escuelas de Segunda Oportunidad</h3>
+      <p><strong>DigIgual-E2O</strong> se ha presentado a la convocatoria de Proyectos de Investigación Aplicada (Línea 2) de la Junta de Andalucía y está liderado por Francisco José García Aguilera y Esther Mena Rodríguez. Su objetivo es analizar la brecha digital de género en las E2O y diseñar, implementar y evaluar un programa de intervención dirigido a jóvenes, junto con acciones formativas para los equipos educativos.</p>
+      <p><strong>SOSTENIA-E2O-ANDALUCÍA</strong> se ha presentado a una convocatoria de la Universidad de Málaga sobre género, inclusión y sostenibilidad social y está liderado por Francisco José García Aguilera. La propuesta plantea un estudio comparado en cuatro Escuelas de Segunda Oportunidad de Andalucía, desde una perspectiva interseccional y en conexión con los Objetivos de Desarrollo Sostenible 4, 5, 8, 10 y 12.</p>
+
+      <h3>Inteligencia artificial y comunicación inclusiva</h3>
+      <p><strong>BREGENIA</strong> (PID2026-181177OB-I00), <em>Brecha de género ante la inteligencia artificial generativa en el profesorado universitario: competencias, confianza y necesidades de intervención</em>, se ha presentado a la convocatoria de Proyectos de Generación de Conocimiento 2026 de la Agencia Estatal de Investigación (AEI) y está liderado por Esther Mena Rodríguez y Miguel Ángel Fernández Jiménez. Busca analizar las desigualdades de género en las competencias, la confianza y el uso de la inteligencia artificial generativa entre el profesorado universitario, identificar necesidades formativas y diseñar propuestas de intervención que favorezcan una integración crítica, responsable e igualitaria de estas tecnologías en la docencia y la investigación.</p>
+      <p><strong>INCLUCOM</strong> (FCT-26-25586), <em>Comunicar para incluir: diseño, implementación y evaluación de un modelo de comunicación institucional inclusiva para el Ayuntamiento de Nerja</em>, se ha presentado a la convocatoria de Ayudas para el Fomento de la Cultura de la Innovación Pública 2026, en la categoría de asesoramiento científico entre la comunidad científica y las administraciones públicas. Está liderado por Esther Mena Rodríguez y se desarrolla en colaboración con el Ayuntamiento de Nerja. Su objetivo es diseñar, implementar y evaluar un modelo de comunicación institucional inclusiva basado en la evidencia científica, que incorpore criterios de igualdad, diversidad, accesibilidad y uso responsable de la inteligencia artificial. Contempla el diagnóstico de la comunicación municipal, el asesoramiento científico, la formación del personal y el desarrollo de herramientas y buenas prácticas transferibles a otras administraciones públicas.</p>
+
+      <p>Estas iniciativas refuerzan el compromiso de PRACTICE con una investigación aplicada, conectada con las necesidades sociales y orientada a generar conocimiento que contribuya a mejorar las prácticas educativas e institucionales y a ampliar las oportunidades de las personas.</p>
+    </div>
+  </article>
+
+  <article class="noticia">
+    <div class="noticia-meta">
+      <span class="noticia-cat cat-evento">Taller · Próximo evento</span>
+      <span class="noticia-fecha">12 de noviembre de 2026</span>
+    </div>
+    <h2>Estela Isequilla impartirá un taller sobre bienestar personal y autoestima en la Semana Cultural de la Facultad de Psicología y Logopedia</h2>
+
+    <div class="curso-destacado">
+      <a class="curso-cartel" href="noticias/cartel-semana-cultural-psicologia.jpeg" target="_blank" rel="noopener" aria-label="Ver el cartel del taller a tamaño completo">
+        <img src="noticias/cartel-semana-cultural-psicologia.jpeg" alt="Cartel del Taller 3: Dinámicas para el Bienestar Personal y la Autoestima, en la Semana Cultural de la Facultad de Psicología y Logopedia" onerror="this.closest('.curso-destacado').classList.add('sin-cartel');this.closest('.curso-cartel').remove()">
+      </a>
+      <div class="curso-datos">
+        <h3>Datos del taller</h3>
+        <dl>
+          <div><dt>Fecha</dt><dd><strong>Jueves 12 de noviembre de 2026</strong></dd></div>
+          <div><dt>Taller</dt><dd>Taller 3: Dinámicas para el Bienestar Personal y la Autoestima</dd></div>
+          <div><dt>Imparte</dt><dd>Dra. Estela Isequilla Alarcón</dd></div>
+          <div><dt>Dónde</dt><dd>Semana Cultural de la Facultad de Psicología y Logopedia</dd></div>
+          <div><dt>Inscripción</dt><dd>Mediante formulario online</dd></div>
+        </dl>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScP66hyE_Gw2j9INn_EPHEPsjWXgCJTl7wvpQS3xbG10HoZbw/viewform?pli=1" target="_blank" rel="noopener" class="noticia-link-ext">Apuntarme al taller</a>
+      </div>
+    </div>
+
+    <div class="noticia-body">
+      <p>El jueves 12 de noviembre, nuestra compañera <strong>Dra. Estela Isequilla Alarcón</strong>, investigadora de PRACTICE, participará en la <strong>Semana Cultural de la Facultad de Psicología y Logopedia</strong> con el <strong>Taller 3: Dinámicas para el Bienestar Personal y la Autoestima</strong>.</p>
+      <p><strong>¿Qué veremos en este taller?</strong></p>
+      <ul class="programa-lista">
+        <li>Qué entendemos por «bienestar personal».</li>
+        <li>Estrategias pedagógicas para controlar nuestra mente.</li>
+        <li>Requisitos que hay que tener en consideración para trabajar la relajación o la meditación.</li>
+        <li>Qué es la autoestima y cómo trabajarla.</li>
+      </ul>
+      <p>La parte práctica incluirá dinámicas como una <strong>relajación</strong>, <strong>descubrir qué hay en una caja</strong> e <strong>identificar y reconocer nuestras propias emociones</strong>.</p>
+      <p>Para participar, solo tienes que apuntarte a través del formulario de inscripción.</p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLScP66hyE_Gw2j9INn_EPHEPsjWXgCJTl7wvpQS3xbG10HoZbw/viewform?pli=1" target="_blank" rel="noopener" class="noticia-link-ext">Apuntarme al taller</a>
+    </div>
+  </article>
 
   <article class="noticia">
     <div class="noticia-meta">
